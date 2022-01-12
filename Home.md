@@ -63,7 +63,7 @@
 
 ## 🧰기술 스택
 - Front-End
-  + HTML, JavaScript, Ajax
+  + HTML, CSS, JavaScript, Ajax
 - Back-End
   + Python, Flask, MongoDB
 - AI
