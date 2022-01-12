@@ -84,3 +84,19 @@
 |.|POST|/api/recycle_check|{'trash_image':trash_image}|url:recycle{True/False}|
 |분리수거 제출기능|POST|/api/submit|{'id':id,'score':score}|url:result{ranking list}|
 |결과|GET|/result|.|result 페이지 로드|
+
+<br>
+<br>
+
+## + 추가 결정내용 
+### 용어정리
+- 배터리 쓰레기통 - e_waste
+- 플라스틱 쓰레기통 - plastic
+- 고철 쓰레기통 - metal
+- 유리 쓰레기통 - glass
+- 종이 쓰레기통 - paper
+- 음식물 쓰레기통 - organic
+- 일반쓰레기 - trash
+### mongoDB 저장소
+- user : id, pw, count
+- trash : trash_image
