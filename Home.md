@@ -14,19 +14,19 @@
 <br>
 <br>
 
-## 개발기간
+## 📅개발기간
 ![image](https://user-images.githubusercontent.com/56148289/149086656-0aafac18-9da6-4997-a24b-0f2e05db1587.png)
 
 <br>
 <br>
 
-## 와이어프레임
+## 📰와이어프레임
 ![image](https://user-images.githubusercontent.com/56148289/149083236-794571a9-0431-4bbc-bae3-ad5e92e5dc49.png)
 
 <br>
 <br>
 
-## 기능
+## 📍기능
 ### 로그인
 - ID,PW 입력 > 로그인 클릭 > DB 데이터와 비교
 1. `성공` > recycle 화면으로 이동
@@ -49,13 +49,13 @@
 <br>
 <br>
 
-## 아키텍처
+## 🔧아키텍처
 ![image](https://user-images.githubusercontent.com/56148289/149078041-f5da0cd8-f796-473c-80b0-d0aca7015de8.png)
 
 <br>
 <br>
 
-## 기술 스택
+## 🧰기술 스택
 - Front-End
   + HTML, JavaScript, Ajax
 - Back-End
@@ -68,7 +68,7 @@
 <br>
 <br>
 
-## DB 스키마  
+## 🗄️DB 스키마  
 |기능|method|url|request|response|
 |---|---|---|---|---|
 |로그인 기능|GET|/api/login|{'id':id,'pw':'pw'}|/index.html {True(토큰), False}|
